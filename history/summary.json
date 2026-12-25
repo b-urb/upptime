@@ -73,17 +73,17 @@
     "url": "https://cms.burbn.de",
     "icon": "https://icons.duckduckgo.com/ip3/cms.burbn.de.ico",
     "slug": "cms",
-    "status": "down",
+    "status": "up",
     "uptime": "99.65%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.01%",
+    "uptimeDay": "99.35%",
+    "uptimeWeek": "99.91%",
+    "uptimeMonth": "98.99%",
     "uptimeYear": "99.79%",
     "time": 883,
-    "timeDay": 380,
-    "timeWeek": 982,
-    "timeMonth": 2473,
-    "timeYear": 974,
+    "timeDay": 481,
+    "timeWeek": 948,
+    "timeMonth": 2428,
+    "timeYear": 973,
     "dailyMinutesDown": {
       "2025-12-30": 47,
       "2026-07-19": 23,
@@ -95,7 +95,7 @@
       "2026-09-29": 18,
       "2026-11-06": 54,
       "2026-12-02": 433,
-      "2026-12-25": 1
+      "2026-12-25": 9
     }
   },
   {
@@ -120,7 +120,7 @@
       "2025-12-28": 1440,
       "2025-12-27": 1440,
       "2025-12-26": 1440,
-      "2026-12-25": 396,
+      "2026-12-25": 405,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
